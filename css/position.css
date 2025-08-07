@@ -1,0 +1,34 @@
+p{
+    font-size: 30px;
+    
+}
+
+
+.box{
+    height: 150px;
+    width: 150px;
+    border: 2px solid;
+}
+.box-1{
+    background-color: aqua;
+    position:relative;
+    left: 15px;
+    bottom: 70px;
+    top: 50px;
+    
+}
+.box-2{
+    background-color: burlywood;
+    position: fixed;
+    left: 700px;
+    right: 50px;
+    bottom: 100px;
+}
+.box-3{
+    background-color: antiquewhite;
+    position:sticky;
+    left: 0px;
+    bottom: 170px;
+    top: 500px;
+    
+}

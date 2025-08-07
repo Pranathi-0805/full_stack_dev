@@ -1,0 +1,25 @@
+.container{
+    max-width: 800px;
+    padding: 20px;
+    margin: 0 auto;
+    border: 15px;
+    border-color: black;
+    text-align: center;
+    box-shadow: 2px 2px 4px black;
+}
+img{
+    max-width: 300px;
+    border-radius: 15px;/*2rem=32px*/
+    margin-left: 500px;
+    margin-right: auto;
+}
+
+@media (max-width:1000px){
+    img{
+        max-width: 300px;
+    }
+    p{
+        font-size: 30px;
+        color: rgb(167, 74, 8);
+    }
+}

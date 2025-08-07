@@ -1,0 +1,89 @@
+h1{
+    font-size: 80px;
+    font-family: 'Times New Roman', sans-serif;
+    font-weight: bolder;
+    font-style: italic;
+    text-transform: capitalize;
+    text-align: center;
+    text-decoration: underline;
+}
+h3{
+    font-size: 20px;
+    text-transform: capitalize;
+    text-decoration:overline;
+    
+}
+p{
+    line-height: 50px;
+    letter-spacing: 5px;
+    font-size: 20px;
+    font-family:'Times New Roman', Times, serif;
+    font-weight: lighter;
+    
+}
+
+/*Pesudo class(comment)
+ol .first,ul .first{
+    background-color: rgb(211, 228, 243);
+}*/
+h2{
+    font-weight: bolder;
+    font-style: italic;
+    text-decoration: underline;
+    color: crimson;
+}
+li:first-child{
+    
+    text-transform: uppercase;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bolder;
+}
+li:last-child{
+    text-transform: uppercase;
+    color: black;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bolder;
+}
+li:nth-child(even){
+    color: black;
+    text-transform: uppercase;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: bolder;
+}
+li:nth-child(odd){
+    text-transform: uppercase;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bolder;
+}
+a:link,a:visited{
+    font-size: 30px;
+    font-weight: bolder;
+   
+    
+}
+a:hover{
+    color: darkcyan;
+}
+a:active{
+    font-size: 40px;
+}
+/*Pesudo elements*/
+#para::first-letter{
+    font-size: 40px;
+    color:red
+}
+#para::first-line{
+    font-size: large;
+    
+}
+#s{
+    font-style: italic;
+}
+#para::before{
+    content:"This Is Some Information About React: ";
+    color: red
+}
+#para::after{
+    content: "I Hope You Got It!!";
+    color: red
+}

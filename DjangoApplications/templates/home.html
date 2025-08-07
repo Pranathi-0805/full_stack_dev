@@ -1,0 +1,41 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <h1>Welcome to Django!!!!</h1>
+    <img src="{% static 'images/panda.jpeg' %}" alt="" height="250px" width="300px"/>
+    <table border="2" cellpadding="15px" cellspacing="5px">
+        <tr>
+            <th>image</th>
+            <th>Firstname</th>
+            <th>lastname</th>
+            <th>age</th>
+            <th>email</th>
+            <th>branch</th>
+            <th>phone</th>
+            <th>dob</th>
+            <th>grades</th>
+        </tr>
+        <tr>
+           {% for i in s %}
+           <td><img src="{{i.image.url}}" alt="" height="50px" width="50px" /></td>
+           <td>{{i.first_name}}</td>
+           <td>{{i.last_name}}</td>
+           <td>{{i.age}}</td>
+           <td>{{i.email}}</td>
+           <td>{{i.branch}}</td>
+           <td>{{i.phone}}</td>
+           <td>{{i.dob}}</td>
+           <td>{{i.grades}}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>

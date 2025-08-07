@@ -1,0 +1,23 @@
+.block,.inline{
+    width: 200px;
+    height: 50px;
+    font-size: 30px;
+    text-align: center;
+}
+.block{
+    background-color: brown;
+    display: inline-block;
+    visibility: hidden;
+
+    
+}
+.inline{
+    background-color: blue;
+    display: inline-block;
+}
+p{
+    font-size: 20px;
+}
+.first{
+    font-size: 25px;
+}

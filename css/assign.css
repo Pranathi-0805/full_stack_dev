@@ -1,0 +1,18 @@
+nav{
+    height: 50px;
+    width: 600px;
+    border-color: blueviolet;
+    gap: 5px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 20px;
+
+}
+img{
+    height: 50px;
+    width: 50px;
+}
+div{
+    border: 5px;
+    border-color: blueviolet;
+}

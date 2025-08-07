@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Student Registration Form</h1>
+    <form action="">
+        <fieldset>
+            <legend>Personal Information</legend>
+            <label for="username">Full Name:</label>
+            <input type="text" placeholder="Enter Your Full Name" disable/>
+            <label for="email">Email:</label>
+            <input type="email" placeholder="Enter Your MailId"/>
+            <label for="age">Age:</label>
+            <input type="number" placeholder="Enter Your Age" min="1"  max="100"/>
+            <label for="gender">Gender:</label>
+            <select id="gender" placeholder="Select Gender">
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+                <option value="others">Others</option>
+            </select>
+        </fieldset><br><br>
+        <fieldset>
+            <legend>Course Information</legend>
+            <label for="course">Course:</label>
+            <input type="text" placeholder="Enter Your Course"/>
+            <label for="year">Year:</label>
+            <select id="Select Year">
+                <option value="1styear">1st Year</option>
+                <option value="2ndyear">2nd Year</option>
+                <option value="3rdyear">3rd Year</option>
+                <option value="4thyear">4th Year</option>
+            </select>
+        </fieldset><br><br>
+        <input type="button" value="Submit"/>
+        <input type="reset" value="Reset"/>
+    </form>
+</body>
+</html>

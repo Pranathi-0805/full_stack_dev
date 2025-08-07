@@ -1,0 +1,14 @@
+{% block title %}
+<title>SignUp</title>
+{% endblock %} {% block content %}
+<h1>Registration Form</h1>
+<form action="{% url 'register' %}" method="POST">
+    {% csrf_token %}
+    {{form.as_table}}
+    <br />
+    <button type="submit">Submit</button>
+    <h3>If You Already Registered
+    <a href="{% url 'home' %}">Login</a>
+    </h3>
+</form>
+{% endblock %}
